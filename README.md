@@ -87,12 +87,6 @@ awk -F, 'NR>1 {sum += $5*$6} END {print sum}' data/sales.csv        # total reve
 awk -F, 'NR>1 {r[$3] += $5*$6} END {for (k in r) print k, r[k]}' data/sales.csv | sort
 ```
 
-## Screenshots
-Add your own terminal screenshots here after you run the project:
-- `screenshots/task1_files.png`
-- `screenshots/task2_analysis.png`
-- `screenshots/task3_permissions.png`
-
 ## Also learned (theory, from the course)
 Users and groups, file transfer with `scp`, networking commands, and `grep`, `find`, `sed`, `awk`.
 The course also covers LVM (volume management), which I understand at a basic level.
